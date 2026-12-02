@@ -1175,6 +1175,11 @@
 					"exact_class": [
 						"Maps"
 					],
+					"rarity": [
+						"normal",
+						"magic",
+						"rare"
+					],
 					"any_condition": {
 						"ruthless": false
 					},
