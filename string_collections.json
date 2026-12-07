@@ -82,6 +82,58 @@
 		"Awakened Unleash Support",
 		"Awakened Void Manipulation Support"
 	],
+	"_exceptional_supports": [
+		"Empower Support",
+		"Awakened Empower Support",
+		"Void Shockwave Support",
+		"Vaal Temptation Support",
+		"Pyre Support",
+		"Bonespire Support",
+		"Greater Ancestral Call Support",
+		"Fissure Support",
+		"Divine Sentinel Support",
+		"Annihilation Support",
+		"Overheat Support",
+		"Greater Multistrike Support",
+		"Bloodsoaked Banner Support",
+		"Transfusion Support",
+		"Crystalfall Support",
+		"Enhance Support",
+		"Awakened Enhance Support",
+		"Cast on Ward Break Support",
+		"Machinations Support",
+		"Cull the Weak Support",
+		"Greater Fork Support",
+		"Greater Chain Support",
+		"Lethal Dose Support",
+		"Companionship Support",
+		"Invention Support",
+		"Voidstorm Support",
+		"Pacifism Support",
+		"Unholy Trinity Support",
+		"Enlighten Support",
+		"Greater Spell Echo Support",
+		"Awakened Enlighten Support",
+		"Vaal Sacrifice Support",
+		"Congregation Support",
+		"Greater Spell Cascade Support",
+		"Invert the Rules Support",
+		"Foulgrasp Support",
+		"Hiveborn Support",
+		"Scornful Herald Support",
+		"Hextoad Support",
+		"Hexpass Support",
+		"Greater Kinetic Instability Support",
+		"Cooldown Recovery Support",
+		"Eldritch Blasphemy Support",
+		"Gluttony Support",
+		"Frostmage Support",
+		"Greater Devour Support",
+		"Greater Unleash Support",
+		"Communion Support",
+		"Overloaded Intensity Support",
+		"Coursing Current Support"
+	],
 	"_giga_support_gems": [
 		"Greater Spell Cascade Support",
 		"Eclipse Support",
@@ -137,17 +189,17 @@
 	],
 	"_uncommon_currencies": [
 		"Orb of Alchemy",
-		"Orb of Chance",
-		"Blacksmith's Whetstone",
-		"Armourer's Scrap",
 		"Jeweller's Orb"
 	],
 	"_rare_currencies": [
 		"Orb of Fusing",
+		"Orb of Chance",
+		"Orb of Scouring",
+		"Blacksmith's Whetstone",
+		"Armourer's Scrap",
 		"Orb of Unmaking"
 	],
 	"_nice_currencies": [
-		"Orb of Scouring",
 		"Regal Orb",
 		"Lesser Eldritch Ichor",
 		"Lesser Eldritch Ember",
@@ -215,7 +267,8 @@
 		"Eldritch Orb of Annulment",
 		"Crescent Splinter",
 		"Memory of Loneliness",
-		"Divine Vessel"
+		"Divine Vessel",
+		"Sacred Orb"
 	],
 	"_leader_veiled_mods": [
 		"Catarina's Veiled",
@@ -1018,7 +1071,8 @@
 		"The Fox",
 		"Earth Drinker",
 		"The Chains That Bind",
-		"Grave Knowledge"
+		"Grave Knowledge",
+		"The Risk"
 	],
 	"_high_divination_cards": [
 		"The Cataclysm",
@@ -1039,7 +1093,9 @@
 		"Brush, Paint and Palette",
 		"The Nurse",
 		"Eldritch Perfection",
-		"Akil's Prophecy"
+		"Akil's Prophecy",
+		"Deathly Designs",
+		"The Patient"
 	],
 	"_dog_uniques": [
 		"Brass Spirit Shield",

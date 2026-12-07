@@ -273,23 +273,29 @@
 							"exact_base_type": "_giga_support_gems"
 						},
 						{
-							"exact_base_type": [
-								"Empower Support",
-								"Enlighten Support",
-								"Enhance Support"
-							]
+							"exact_base_type": "_exceptional_supports"
 						},
 						{
 							"gem_level": 21
 						},
 						{
-							"quality": "> 0"
+							"quality": "> 0",
+							"strictness": "< 2"
+						},
+						{
+							"quality": "> 10",
+							"strictness": "== 2"
 						},
 						{
 							"transfigured": true
 						}
 					],
-					"label": "valuable_gem"
+					"label": "valuable_gem",
+					"icon": {
+						"colour": "green",
+						"shape": "star",
+						"size": "large"
+					}
 				},
 				{
 					"group": [
@@ -452,9 +458,6 @@
 			"rules": [
 				{
 					"hide": true,
-					"any_condition": {
-						"ssf": false
-					},
 					"exact_base_type": [
 						"Amber Oil",
 						"Clear Oil",
@@ -601,6 +604,41 @@
 					],
 					"exact_base_type": [
 						"Ritual Splinter"
+					]
+				},
+				{
+					"exact_base_type": [
+						"Omen of Adrenaline",
+						"Omen of Amelioration",
+						"Omen of Brilliance",
+						"Omen of Death's Door",
+						"Omen of Death-dancing",
+						"Omen of Refreshment",
+						"Omen of Return",
+						"Omen of the Soul Devourer"
+					],
+					"hide": true
+				},
+				{
+					"group": [
+						{
+							"base_type": [
+								"Imperfect"
+							],
+							"hide": true
+						},
+						{
+							"base_type": [
+								"Perfect"
+							],
+							"hide": false
+						},
+						{
+							"hide": true
+						}
+					],
+					"exact_class": [
+						"Corpses"
 					]
 				}
 			]
@@ -1108,7 +1146,7 @@
 						},
 						{
 							"hide": true,
-							"strictness": 1,
+							"strictness": ">= 1",
 							"stack_size": "< 800",
 							"area_level": ">= 80"
 						},
@@ -1438,8 +1476,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_claws",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_claws",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_claws",
@@ -1479,8 +1523,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_daggers",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_daggers",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_daggers",
@@ -1520,8 +1570,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_wands",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_wands",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_wands",
@@ -1561,8 +1617,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_thrusting_swords",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_thrusting_swords",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_thrusting_swords",
@@ -1602,8 +1664,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_1h_swords",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_1h_swords",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_1h_swords",
@@ -1643,8 +1711,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_1h_axes",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_1h_axes",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_1h_axes",
@@ -1684,8 +1758,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_1h_maces",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_1h_maces",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_1h_maces",
@@ -1725,8 +1805,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_sceptres",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_sceptres",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_sceptres",
@@ -1766,8 +1852,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_rune_daggers",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_rune_daggers",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_rune_daggers",
@@ -1807,8 +1899,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_bows",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_bows",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_bows",
@@ -1848,8 +1946,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_staves",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_staves",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_staves",
@@ -1889,8 +1993,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_2h_swords",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_2h_swords",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_2h_swords",
@@ -1930,8 +2040,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_2h_maces",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_2h_maces",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_2h_maces",
@@ -1971,8 +2087,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_2h_axes",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_2h_axes",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_2h_axes",
@@ -2012,8 +2134,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_warstaves",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_warstaves",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_warstaves",
@@ -2089,8 +2217,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_str_shields",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_str_shields",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_str_shields",
@@ -2134,8 +2268,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_strdex_shields",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_strdex_shields",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_strdex_shields",
@@ -2179,8 +2319,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_dex_shields",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dex_shields",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_dex_shields",
@@ -2224,8 +2370,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_dexint_shields",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dexint_shields",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_dexint_shields",
@@ -2269,8 +2421,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_int_shields",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_int_shields",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_int_shields",
@@ -2314,8 +2472,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_intstr_shields",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_intstr_shields",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_intstr_shields",
@@ -2359,8 +2523,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_str_gloves",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_str_gloves",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_str_gloves",
@@ -2404,8 +2574,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_strdex_gloves",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_strdex_gloves",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_strdex_gloves",
@@ -2449,8 +2625,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_dex_gloves",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dex_gloves",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_dex_gloves",
@@ -2494,8 +2676,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_dexint_gloves",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dexint_gloves",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_dexint_gloves",
@@ -2539,8 +2727,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_int_gloves",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_int_gloves",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_int_gloves",
@@ -2584,8 +2778,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_intstr_gloves",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_intstr_gloves",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_intstr_gloves",
@@ -2629,8 +2829,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_str_boots",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_str_boots",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_str_boots",
@@ -2674,8 +2880,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_strdex_boots",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_strdex_boots",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_strdex_boots",
@@ -2719,8 +2931,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_dex_boots",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dex_boots",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_dex_boots",
@@ -2764,8 +2982,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_dexint_boots",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dexint_boots",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_dexint_boots",
@@ -2809,8 +3033,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_int_boots",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_int_boots",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_int_boots",
@@ -2854,8 +3084,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_intstr_boots",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_intstr_boots",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_intstr_boots",
@@ -2899,8 +3135,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_str_body_armours",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_str_body_armours",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_str_body_armours",
@@ -2944,8 +3186,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_strdex_body_armours",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_strdex_body_armours",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_strdex_body_armours",
@@ -2989,8 +3237,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_dex_body_armours",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dex_body_armours",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_dex_body_armours",
@@ -3034,8 +3288,14 @@
 							"label": "good_rare"
 						},
 						{
+							
+							"exact_base_type": "_t2_dexint_body_armours",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
 							"exact_base_type": "_t1_dexint_body_armours",
-							"strictness": ">= 1"
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_dexint_body_armours",
@@ -3079,8 +3339,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_int_body_armours",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_int_body_armours",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_int_body_armours",
@@ -3124,8 +3390,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_intstr_body_armours",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_intstr_body_armours",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_intstr_body_armours",
@@ -3169,8 +3441,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_str_helmets",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_str_helmets",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_str_helmets",
@@ -3214,8 +3492,14 @@
 							"label": "good_rare"
 						},
 						{
+							
+							"exact_base_type": "_t2_strdex_helmets",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
 							"exact_base_type": "_t1_strdex_helmets",
-							"strictness": ">= 1"
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_strdex_helmets",
@@ -3259,8 +3543,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_dex_helmets",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dex_helmets",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_dex_helmets",
@@ -3304,8 +3594,14 @@
 							"label": "good_rare"
 						},
 						{
+							
+							"exact_base_type": "_t2_dexint_helmets",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
 							"exact_base_type": "_t1_dexint_helmets",
-							"strictness": ">= 1"
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_dexint_helmets",
@@ -3349,8 +3645,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_int_helmets",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_int_helmets",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_int_helmets",
@@ -3394,8 +3696,14 @@
 							"label": "good_rare"
 						},
 						{
+							
 							"exact_base_type": "_t1_intstr_helmets",
-							"strictness": ">= 1"
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_intstr_helmets",
+							"strictness": "== 1"
 						},
 						{
 							"exact_base_type": "_t2_intstr_helmets",
@@ -3439,7 +3747,19 @@
 							"label": "good_rare"
 						},
 						{
-							"exact_base_type": "_t2_jewellry"
+							"exact_base_type": "_t2_jewellry",
+							"strictness": "< 2"
+						},
+						{
+							"exact_base_type": "_t2_jewellry",
+							"item_tier": "> 1",
+							"strictness": 2
+						},
+						{
+							"exact_base_type": "_t2_jewellry",
+							"item_tier": "== 1",
+							"strictness": 2,
+							"hide": true
 						},
 						{
 							"exact_base_type": "_t3_jewellry",
