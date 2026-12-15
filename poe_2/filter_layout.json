@@ -1,0 +1,3049 @@
+{
+	"strictness": 0,
+	"global_label_overrides": {},
+	"conditions": {},
+	"macros": {},
+	"string_collections": {},
+	"labels": {
+		"leveling_item": {
+			"border": "#000FF0FF"
+		},
+		"good_leveling_item": {
+			"border": "#000FF0FF",
+			"effect": "grey",
+			"icon": {
+				"size": "small",
+				"shape": "triangle",
+				"colour": "white"
+			}
+		},
+		"leveling_flask": {
+			"border": "#000FF0FF"
+		},
+		"valuable_gem": {
+			"border": "#00B400FF",
+			"text": "#00B400FF"
+		},
+		"good_cluster": {
+			"text": "187 187 187 255",
+			"border": "187 187 187 255",
+			"effect": "grey"
+		},
+		"breach_label": {
+			"text": "208 32 144 255",
+			"border": "208 32 144 255"
+		},
+		"delirium_label": {
+			"text": "187 187 187 255",
+			"border": "187 187 187 255"
+		},
+		"legion_label": {
+			"text": "172 49 206 255",
+			"border": "172 49 206 255"
+		},
+		"currency_label": {
+			"text": "249 150 25 255",
+			"border": "249 150 25 255"
+		},
+		"good_rare": {
+			"border": "200 200 00 255"
+		}
+	},
+	"icons": {},
+	"layout": [
+		{
+			"category": "Total Override",
+			"comment": "First rows of the filter, overrides all of it, good for finding specific items for a short period of time.",
+			"rules": [
+				{
+					"exact_base_type": [
+						"Reaping Staff"
+					],
+					"label": "good_leveling_item"
+				}
+			]
+		},
+		{
+			"category": "Leveling",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": [
+								"Lesser Life Flask",
+								"Lesser Mana Flask"
+							],
+							"area_level": "> 12"
+						},
+						{
+							"exact_base_type": [
+								"Medium Life Flask",
+								"Medium Mana Flask"
+							],
+							"area_level": "> 15"
+						},
+						{
+							"exact_base_type": [
+								"Greater Life Flask",
+								"Greater Mana Flask"
+							],
+							"area_level": "> 18"
+						},
+						{
+							"exact_base_type": [
+								"Grand Life Flask",
+								"Grand Mana Flask"
+							],
+							"area_level": "> 24"
+						},
+						{
+							"exact_base_type": [
+								"Giant Life Flask",
+								"Giant Mana Flask"
+							],
+							"area_level": "> 36"
+						},
+						{
+							"exact_base_type": [
+								"Colossal Life Flask",
+								"Colossal Mana Flask"
+							],
+							"area_level": "> 42"
+						},
+						{
+							"exact_base_type": [
+								"Gargantuan Life Flask",
+								"Gargantuan Mana Flask"
+							],
+							"area_level": "> 48"
+						},
+						{
+							"exact_base_type": [
+								"Transcendent Life Flask",
+								"Transcendent Mana Flask"
+							],
+							"area_level": "> 54"
+						}
+					],
+					"hide": true,
+					"label": "leveling_flask",
+					"quality": 0
+				},
+				{
+					"area_level": "< 68",
+					"exact_class": [
+						"Life Flasks",
+						"Mana Flasks"
+					]
+				},
+				{
+					"exact_class": [
+						"Boots"
+					],
+					"area_level": "< 30",
+					"rarity": [
+						"magic"
+					],
+					"label": "leveling_item",
+					"icon": {
+						"size": "small",
+						"shape": "triangle",
+						"colour": "white"
+					}
+				},
+				{
+					"area_level": "< 10",
+					"exact_class": "_all_item_classes",
+					"rarity": [
+						"normal"
+					]
+				},
+				{
+					"area_level": "< 30",
+					"exact_class": "_all_item_classes",
+					"rarity": [
+						"magic"
+					]
+				}
+			]
+		},
+		{
+			"category": "General Rules",
+			"rules": [
+				{
+					"exact_class": [
+						"Skill Gems",
+						"Support Gems"
+					],
+					"exact_base_type": "_lineage_supports",
+					"label": "valuable_gem",
+					"icon": {
+						"colour": "green",
+						"shape": "star",
+						"size": "large"
+					}
+				},
+				{
+					"gem_level": ">= 19",
+					"label": "valuable_gem",
+					"icon": {
+						"colour": "green",
+						"shape": "star",
+						"size": "large"
+					},
+					"base_type": [
+						"Uncut Skill Gem",
+						"Uncut Spirit Gem"
+					]
+				},
+				{
+					"icon": {
+						"colour": "green",
+						"shape": "circle",
+						"size": "small"
+					},
+					"base_type": [
+						"Uncut Skill Gem",
+						"Uncut Spirit Gem",
+						"Uncut Support Gem"
+					]
+				},
+				{
+					"exact_class": [
+						"Skill Gems",
+						"Support Gems"
+					]
+				}
+			]
+		},
+		{
+			"category": "Flasks",
+			"rules": [
+				{
+					"group": [
+						{
+							"comment": "Once we start finding high level flasks we should pick them up for rolling.",
+							"hide": false,
+							"item_level": "> 84",
+							"exact_class": [
+								"Life Flasks",
+								"Mana Flasks"
+							],
+							"any_condition": {
+								"ssf": false
+							}
+						},
+						{
+							"hide": false,
+							"quality": ">= 20",
+							"effect": "grey",
+							"icon": {
+								"colour": "white",
+								"shape": "diamond",
+								"size": "small"
+							}
+						},
+						{
+							"hide": false,
+							"quality": "> 15",
+							"effect": "grey",
+							"icon": {
+								"size": "small",
+								"shape": "circle",
+								"colour": "grey"
+							}
+						},
+						{
+							"hide": false,
+							"quality": "> 0"
+						},
+						{
+							"comment": "Early mapping flasks",
+							"hide": false,
+							"area_level": "< 73",
+							"exact_base_type": [
+								"Ultimate Life Flask",
+								"Ultimate Mana Flask"
+							]
+						},
+						{
+							"comment": "Hide the rest of the flasks in maps.",
+							"hide": true
+						}
+					],
+					"hide": true,
+					"area_level": ">= 68",
+					"rarity": [
+						"normal",
+						"magic"
+					],
+					"exact_class": [
+						"Life Flasks",
+						"Mana Flasks"
+					]
+				}
+			]
+		},
+		{
+			"category": "Scrolls",
+			"rules": [
+				{
+					"hide": true,
+					"exact_base_type": [
+						"Scroll Fragment"
+					]
+				},
+				{
+					"hide": true,
+					"exact_base_type": [
+						"Portal Scroll",
+						"Scroll of Wisdom"
+					],
+					"group": [
+						{
+							"stack_size": 1,
+							"area_level": ">= 65"
+						},
+						{
+							"stack_size": "< 5",
+							"area_level": ">= 72"
+						},
+						{
+							"stack_size": "< 8",
+							"area_level": ">= 76"
+						},
+						{
+							"stack_size": "< 10",
+							"area_level": ">= 80"
+						}
+					]
+				},
+				{
+					"base_type": [
+						"Portal Scroll",
+						"Scroll of Wisdom"
+					]
+				}
+			]
+		},
+		{
+			"category": "Essences",
+			"rules": [
+				{
+					"exact_class": "Stackable Currency",
+					"base_type": [
+						"Essence of"
+					],
+					"label": {
+						"text": "72 49 206 255",
+						"border": "72 49 206 255"
+					},
+					"icon": {
+						"size": "small",
+						"colour": "blue",
+						"shape": "kite"
+					}
+				}
+			]
+		},
+		{
+			"category": "Ritual",
+			"rules": [
+				{
+					"group": [
+						{
+							"hide": true,
+							"any_condition": {
+								"ssf": true
+							}
+						},
+						{
+							"any_condition": {
+								"ssf": false
+							}
+						}
+					],
+					"exact_base_type": [
+						"Ritual Splinter"
+					]
+				}
+			]
+		},
+		{
+			"category": "Breach",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_class": [
+								"Wombgifts"
+							],
+							"icon": {
+								"size": "small",
+								"colour": "purple",
+								"shape": "circle"
+							}
+						},
+						{
+							"exact_base_type": [
+								"Breach Splinter"
+							],
+							"icon": {
+								"size": "small",
+								"colour": "purple",
+								"shape": "diamond"
+							}
+						}
+					],
+					"label": "breach_label"
+				}
+			]
+		},
+		{
+			"category": "Delirium",
+			"rules": [
+				{
+					"base_type": [
+						"Ire"
+					],
+					"exact_class": [
+						"Stackable Currency"
+					],
+					"icon": {
+						"size": "small",
+						"colour": "grey",
+						"shape": "circle"
+					},
+					"label": "delirium_label"
+				}
+			]
+		},
+		{
+			"category": "Expedition",
+			"rules": [
+				{
+					"exact_class": [
+						"Expedition Logbooks"
+					],
+					"effect": "grey",
+					"label": {
+						"text": "113 113 217 255",
+						"border": "113 113 217 255"
+					},
+					"icon": {
+						"colour": "grey",
+						"shape": "diamond",
+						"size": "small"
+					}
+				}
+			]
+		},
+		{
+			"category": "Currency",
+			"comment": "Currencies only have rules for *when* something gets hidden, if it's not explicitly marked as hidden it will be shown. The more common currencies are being hidden, even in larger stacks, as you approach the late game. SSF is more lenient and Ruthless is basically always showing everything.",
+			"rules": [
+				{
+					"group": [
+						{
+							"comment": "Bad currency, oftentimes hidden by rules above",
+							"exact_base_type": "_dog_currencies"
+						},
+						{
+							"comment": "Common currencies",
+							"exact_base_type": "_common_currencies"
+						},
+						{
+							"comment": "Uncommon currencies",
+							"exact_base_type": "_uncommon_currencies"
+						},
+						{
+							"comment": "Rare currencies",
+							"exact_base_type": "_rare_currencies"
+						},
+						{
+							"comment": "Nice currencies, probably never hidden",
+							"exact_base_type": "_nice_currencies"
+						}
+					],
+					"exact_class": [
+						"Stackable Currency"
+					],
+					"label": "currency_label",
+					"effect": "yellow",
+					"icon": {
+						"colour": "yellow",
+						"shape": "circle",
+						"size": "small"
+					}
+				},
+				{
+					"comment": "High-tier currencies",
+					"exact_base_type": "_high_tier_currencies",
+					"exact_class": [
+						"Stackable Currency"
+					],
+					"label": "currency_label",
+					"icon": {
+						"colour": "yellow",
+						"shape": "star",
+						"size": "medium"
+					}
+				},
+				{
+					"comment": "Giga-tier currencies",
+					"exact_base_type": "_giga_tier_currencies",
+					"exact_class": [
+						"Stackable Currency"
+					],
+					"label": "currency_label",
+					"icon": {
+						"colour": "yellow",
+						"shape": "star",
+						"size": "large"
+					}
+				}
+			]
+		},
+		{
+			"category": "Gold",
+			"comment": "Gold is automatically picked up so we only care to show larger gold piles, basically those you'd turn back to pick up.",
+			"rules": [
+				{
+					"any_condition": {
+						"ruthless": false
+					},
+					"group": [
+						{
+							"hide": true,
+							"stack_size": "< 200"
+						},
+						{
+							"hide": true,
+							"strictness": 0,
+							"stack_size": "< 300",
+							"area_level": ">= 80"
+						},
+						{
+							"hide": true,
+							"strictness": ">= 1",
+							"stack_size": "< 800",
+							"area_level": ">= 80"
+						},
+						{
+							"hide": false
+						}
+					],
+					"exact_base_type": [
+						"Gold"
+					]
+				},
+				{
+					"any_condition": {
+						"ruthless": true
+					},
+					"group": [
+						{
+							"hide": true,
+							"stack_size": "< 100"
+						},
+						{
+							"hide": true,
+							"stack_size": "< 200",
+							"area_level": ">= 83"
+						},
+						{
+							"hide": false
+						}
+					],
+					"exact_base_type": [
+						"Gold"
+					]
+				}
+			]
+		},
+		{
+			"category": "Waystones",
+			"rules": [
+				{
+					"hide": true,
+					"exact_class": [
+						"Waystones"
+					],
+					"rarity": [
+						"normal",
+						"magic",
+						"rare"
+					],
+					"any_condition": {
+						"ruthless": false
+					},
+					"group": [
+						{
+							"area_level": ">= 69",
+							"waystone_tier": 1
+						},
+						{
+							"area_level": ">= 70",
+							"waystone_tier": 2
+						},
+						{
+							"area_level": ">= 71",
+							"waystone_tier": 3
+						},
+						{
+							"area_level": ">= 72",
+							"waystone_tier": 4
+						},
+						{
+							"area_level": ">= 73",
+							"waystone_tier": 5
+						},
+						{
+							"area_level": ">= 74",
+							"waystone_tier": 6
+						},
+						{
+							"area_level": ">= 75",
+							"waystone_tier": 7
+						},
+						{
+							"area_level": ">= 76",
+							"waystone_tier": 8
+						},
+						{
+							"area_level": ">= 77",
+							"waystone_tier": 9
+						},
+						{
+							"area_level": ">= 78",
+							"waystone_tier": 10
+						},
+						{
+							"area_level": ">= 79",
+							"waystone_tier": 11
+						},
+						{
+							"area_level": ">= 80",
+							"waystone_tier": 12
+						},
+						{
+							"area_level": ">= 81",
+							"waystone_tier": 13
+						}
+					]
+				},
+				{
+					"exact_class": [
+						"Waystones"
+					],
+					"rarity": [
+						"unique"
+					],
+					"effect": "orange",
+					"label": {
+						"border": "254 110 0 255",
+						"text": "254 110 0 255"
+					},
+					"icon": {
+						"colour": "orange",
+						"shape": "cross",
+						"size": "small"
+					}
+				},
+				{
+					"exact_class": [
+						"Waystones"
+					],
+					"waystone_tier": ">= 11",
+					"label": {
+						"border": "213 6 5 255",
+						"text": "213 6 5 255"
+					},
+					"effect": "red",
+					"icon": {
+						"colour": "red",
+						"shape": "cross",
+						"size": "small"
+					}
+				},
+				{
+					"exact_class": [
+						"Waystones"
+					],
+					"waystone_tier": ">= 6",
+					"label": {
+						"border": "223 164 18 255",
+						"text": "223 164 18 255"
+					},
+					"effect": "yellow",
+					"icon": {
+						"colour": "yellow",
+						"shape": "cross",
+						"size": "small"
+					}
+				},
+				{
+					"exact_class": [
+						"Waystones"
+					],
+					"label": {
+						"border": "222 222 222 255",
+						"text": "222 222 222 255"
+					},
+					"effect": "white",
+					"icon": {
+						"colour": "white",
+						"shape": "cross",
+						"size": "small"
+					}
+				}
+			]
+		},
+		{
+			"category": "Map Fragments",
+			"rules": [
+				{
+					"effect": "white",
+					"icon": {
+						"colour": "white",
+						"shape": "diamond",
+						"size": "small"
+					},
+					"exact_class": [
+						"Tablet",
+						"Map Fragments"
+					]
+				}
+			]
+		},
+		{
+			"category": "Jewels",
+			"rules": [
+				{
+					"hide": true,
+					"area_level": ">= 75",
+					"rarity": [
+						"normal",
+						"magic"
+					],
+					"exact_base_type": "_all_jewels"
+				},
+				{
+					"exact_class": [
+						"Abyss Jewels"
+					],
+					"corrupted": true,
+					"label": {
+						"background": "128 0 0 220"
+					}
+				},
+				{
+					"exact_base_type": "_all_jewels"
+				}
+			]
+		},
+		{
+			"category": "Augments",
+			"rules": [
+				{
+					"exact_class": [
+						"Augment"
+					],
+					"label": "legion_label",
+					"icon": {
+						"colour": "blue",
+						"shape": "triangle",
+						"size": "small"
+					}
+				}
+			]
+		},
+		{
+			"category": "General Equipment",
+			"rules": [
+				{
+					"quality": "> 0",
+					"exact_class": "_armours_and_weapons"
+				},
+				{
+					"synthesised": true
+				},
+				{
+					"rarity": [
+						"magic",
+						"rare"
+					],
+					"identified": true
+				},
+				{
+					"fractured": true
+				},
+				{
+					"rarity": [
+						"rare"
+					]
+				}
+			]
+		},
+		{
+			"category": "Charms",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": [
+								"Thawing Charm",
+								"Staunching Charm",
+								"Antidote Charm",
+								"Dousing Charm",
+								"Grounding Charm",
+								"Stone Charm"
+							]
+						},
+						{
+							"hide": true,
+							"area_level": ">= 65",
+							"exact_base_type": [
+								"Ruby Charm",
+								"Sapphire Charm",
+								"Topaz Charm",
+								"Silver Charm",
+								"Amethyst Charm",
+								"Golden Charm"
+							],
+							"rarity": [
+								"normal",
+								"magic"
+							]
+						},
+						{
+							"hide": false,
+							"area_level": "< 65",
+							"exact_base_type": [
+								"Ruby Charm",
+								"Sapphire Charm",
+								"Topaz Charm",
+								"Silver Charm",
+								"Amethyst Charm",
+								"Golden Charm"
+							]
+						}
+					],
+					"exact_class": [
+						"Charms"
+					]
+				}
+			]
+		},
+		{
+			"category": "Normal/Magic Equipment",
+			"comment": "Once you enter maps all normal and magic items are hidden by default, the exception being things with 20+ quality.",
+			"rules": [
+				{
+					"comment": "Exceptional item bases, should perhaps be using only T1 bases for a stricter variant but I can't be arsed making that list right now",
+					"quality": "> 20",
+					"exact_class": "_all_item_classes",
+					"rarity": [
+						"normal",
+						"magic"
+					],
+					"icon": {
+						"colour": "white",
+						"shape": "hexagon",
+						"size": "small"
+					}
+				},
+				{
+					"comment": "Bad equipment is generally not worth, but show tiered ones for lower level maps.",
+					"rarity": [
+						"magic",
+						"rare"
+					],
+					"item_tier": "> 1"
+				},
+				{
+					"comment": "Early mapping magic items that are worth identifying",
+					"rarity": [
+						"magic"
+					],
+					"exact_base_type": [
+						"_t2_jewellry",
+						"_t1_wands",
+						"_t1_staves"
+					]
+				},
+				{
+					"comment": "Being a bit overspecific of what a 'bad' item is, might need to be a bit looser to catch more items.",
+					"hide": true,
+					"area_level": ">= 65",
+					"exact_class": "_all_item_classes",
+					"quality": "<= 20",
+					"synthesised": false,
+					"fractured": false,
+					"rarity": [
+						"normal",
+						"magic"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Daggers",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_daggers",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_daggers",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_daggers",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_daggers",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_daggers",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_daggers",
+							"area_level": "< 80",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_daggers": false
+					},
+					"exact_class": [
+						"Daggers"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Wands",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_wands",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_wands",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_wands",
+							"strictness": "== 1"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_wands": false
+					},
+					"exact_class": [
+						"Wands"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Spears",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_spears",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_spears",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_spears",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_spears",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_spears",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_spears",
+							"area_level": "< 80",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_1h_swords": false
+					},
+					"exact_class": [
+						"Spears"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Talismans",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_talismans",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_talismans",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_talismans",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_talismans",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_talismans",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_talismans",
+							"area_level": "< 80",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_1h_swords": false
+					},
+					"exact_class": [
+						"Talismans"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Traps",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_traps",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_traps",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_traps",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_traps",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_traps",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_traps",
+							"area_level": "< 80",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_1h_swords": false
+					},
+					"exact_class": [
+						"Talismans"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare One Hand Swords",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_1h_swords",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_1h_swords",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_1h_swords",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_1h_swords",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_1h_swords",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_1h_swords",
+							"area_level": "< 80",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_1h_swords": false
+					},
+					"exact_class": [
+						"One Hand Swords"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare One Hand Maces",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_1h_maces",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_1h_maces",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_1h_maces",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_1h_maces",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_1h_maces",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_1h_maces",
+							"area_level": "< 80",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_1h_maces": false
+					},
+					"exact_class": [
+						"One Hand Maces"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Sceptres",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_sceptres",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_sceptres",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_sceptres",
+							"strictness": "== 1"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_sceptres": false
+					},
+					"exact_class": [
+						"Sceptres"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Bows",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_bows",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_bows",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_bows",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_bows",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_bows",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_bows",
+							"area_level": "< 80",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_bows": false
+					},
+					"exact_class": [
+						"Bows"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Crossbows",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_crossbows",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_crossbows",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_crossbows",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_crossbows",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_crossbows",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_crossbows",
+							"area_level": "< 80",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_crossbows": false
+					},
+					"exact_class": [
+						"Crossbows"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Staves",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_staves",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_staves",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_staves",
+							"strictness": "== 1"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_staves": false
+					},
+					"exact_class": [
+						"Staves"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Two Hand Swords",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_2h_swords",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_2h_swords",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_2h_swords",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_2h_swords",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_2h_swords",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_2h_swords",
+							"area_level": "< 80",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_2h_swords": false
+					},
+					"exact_class": [
+						"Two Hand Swords"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Two Hand Maces",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_2h_maces",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_2h_maces",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_2h_maces",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_2h_maces",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_2h_maces",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_2h_maces",
+							"area_level": "< 80",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_2h_maces": false
+					},
+					"exact_class": [
+						"Two Hand Maces"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Quarterstaves",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_quarterstaves",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_quarterstaves",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_quarterstaves",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_quarterstaves",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_quarterstaves",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_quarterstaves",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_quarterstaves": false
+					},
+					"exact_class": [
+						"Quarterstaves"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Quivers",
+			"comment": "TODO: Very unfinished, refine when you next play a bow build.",
+			"rules": [
+				{
+					"exact_base_type": "_quivers",
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_quivers": false
+					},
+					"exact_class": [
+						"Quivers"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Tower Shields",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_str_shields",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_str_shields",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_str_shields",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_str_shields",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_str_shields",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_str_shields",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_str_shields": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Tower Shields"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Strength/Dexterity Shields",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_strdex_shields",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_strdex_shields",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_strdex_shields",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_strdex_shields",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_strdex_shields",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_strdex_shields",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_strdex_shields": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Targes"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Dexterity Shields",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_dex_shields",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_dex_shields",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dex_shields",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_dex_shields",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_dex_shields",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_dex_shields",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_dex_shields": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Bucklers"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Intelligence Shields",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_int_shields",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_int_shields",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_int_shields",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_int_shields",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_int_shields",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_int_shields",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_int_shields": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Foci"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Intelligence/Strength Shields",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_intstr_shields",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_intstr_shields",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_intstr_shields",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_intstr_shields",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_intstr_shields",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_intstr_shields",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_intstr_shields": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Crest Shields"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Strength Gloves",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_str_gloves",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_str_gloves",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_str_gloves",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_str_gloves",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_str_gloves",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_str_gloves",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_str_gloves": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Gloves"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Strength/Dexterity Gloves",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_strdex_gloves",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_strdex_gloves",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_strdex_gloves",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_strdex_gloves",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_strdex_gloves",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_strdex_gloves",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_strdex_gloves": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Gloves"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Dexterity Gloves",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_dex_gloves",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_dex_gloves",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dex_gloves",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_dex_gloves",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_dex_gloves",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_dex_gloves",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_dex_gloves": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Gloves"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Dexterity/Intelligence Gloves",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_dexint_gloves",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_dexint_gloves",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dexint_gloves",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_dexint_gloves",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_dexint_gloves",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_dexint_gloves",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_dexint_gloves": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Gloves"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Intelligence Gloves",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_int_gloves",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_int_gloves",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_int_gloves",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_int_gloves",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_int_gloves",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_int_gloves",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_int_gloves": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Gloves"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Intelligence/Strength Gloves",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_intstr_gloves",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_intstr_gloves",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_intstr_gloves",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_intstr_gloves",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_intstr_gloves",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_intstr_gloves",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_intstr_gloves": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Gloves"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Strength Boots",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_str_boots",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_str_boots",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_str_boots",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_str_boots",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_str_boots",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_str_boots",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_str_boots": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Boots"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Strength/Dexterity Boots",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_strdex_boots",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_strdex_boots",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_strdex_boots",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_strdex_boots",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_strdex_boots",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_strdex_boots",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_strdex_boots": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Boots"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Dexterity Boots",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_dex_boots",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_dex_boots",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dex_boots",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_dex_boots",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_dex_boots",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_dex_boots",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_dex_boots": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Boots"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Dexterity/Intelligence Boots",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_dexint_boots",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_dexint_boots",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dexint_boots",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_dexint_boots",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_dexint_boots",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_dexint_boots",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_dexint_boots": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Boots"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Intelligence Boots",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_int_boots",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_int_boots",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_int_boots",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_int_boots",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_int_boots",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_int_boots",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_int_boots": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Boots"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Intelligence/Strength Boots",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_intstr_boots",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_intstr_boots",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_intstr_boots",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_intstr_boots",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_intstr_boots",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_intstr_boots",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_intstr_boots": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Boots"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Strength Body Armours",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_str_body_armours",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_str_body_armours",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_str_body_armours",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_str_body_armours",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_str_body_armours",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_str_body_armours",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_str_body_armours": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Body Armours"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Strength/Dexterity Body Armours",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_strdex_body_armours",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_strdex_body_armours",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_strdex_body_armours",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_strdex_body_armours",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_strdex_body_armours",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_strdex_body_armours",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_strdex_body_armours": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Body Armours"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Dexterity Body Armours",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_dex_body_armours",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_dex_body_armours",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dex_body_armours",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_dex_body_armours",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_dex_body_armours",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_dex_body_armours",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_dex_body_armours": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Body Armours"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Dexterity/Intelligence Body Armours",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_dexint_body_armours",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t2_dexint_body_armours",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dexint_body_armours",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_dexint_body_armours",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_dexint_body_armours",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_dexint_body_armours",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_dexint_body_armours": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Body Armours"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Intelligence Body Armours",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_int_body_armours",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_int_body_armours",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_int_body_armours",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_int_body_armours",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_int_body_armours",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_int_body_armours",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_int_body_armours": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Body Armours"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Intelligence/Strength Body Armours",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_intstr_body_armours",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_intstr_body_armours",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_intstr_body_armours",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_intstr_body_armours",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_intstr_body_armours",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_intstr_body_armours",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_intstr_body_armours": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Body Armours"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Strength Helmets",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_str_helmets",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_str_helmets",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_str_helmets",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_str_helmets",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_str_helmets",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_str_helmets",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_str_helmets": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Helmets"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Strength/Dexterity Helmets",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_strdex_helmets",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t2_strdex_helmets",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_strdex_helmets",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_strdex_helmets",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_strdex_helmets",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_strdex_helmets",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_strdex_helmets": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Helmets"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Dexterity Helmets",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_dex_helmets",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_dex_helmets",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dex_helmets",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_dex_helmets",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_dex_helmets",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_dex_helmets",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_dex_helmets": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Helmets"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Dexterity/Intelligence Helmets",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_dexint_helmets",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t2_dexint_helmets",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_dexint_helmets",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_dexint_helmets",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_dexint_helmets",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_dexint_helmets",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_dexint_helmets": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Helmets"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Intelligence Helmets",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_int_helmets",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_int_helmets",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_int_helmets",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_int_helmets",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_int_helmets",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_int_helmets",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_int_helmets": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Helmets"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Intelligence/Strength Helmets",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_intstr_helmets",
+							"label": "good_rare"
+						},
+						{
+							
+							"exact_base_type": "_t1_intstr_helmets",
+							"strictness": "== 2",
+							"item_tier": "> 1"
+						},
+						{
+							"exact_base_type": "_t1_intstr_helmets",
+							"strictness": "== 1"
+						},
+						{
+							"exact_base_type": "_t2_intstr_helmets",
+							"strictness": ">= 1",
+							"item_tier": ">= 5"
+						},
+						{
+							"exact_base_type": "_t2_intstr_helmets",
+							"area_level": "< 80"
+						},
+						{
+							"exact_base_type": "_t2_intstr_helmets",
+							"item_tier": "> 3"
+						}
+					],
+					"strictness": 0,
+					"identified": false,
+					"any_condition": {
+						"hide_intstr_helmets": false
+					},
+					"rarity": [
+						"rare"
+					],
+					"exact_class": [
+						"Helmets"
+					]
+				}
+			]
+		},
+		{
+			"category": "Rare Jewellry",
+			"rules": [
+				{
+					"group": [
+						{
+							"exact_base_type": "_t1_jewellry",
+							"label": "good_rare"
+						},
+						{
+							"exact_base_type": "_t2_jewellry",
+							"strictness": "< 2"
+						},
+						{
+							"exact_base_type": "_t2_jewellry",
+							"item_tier": "> 1",
+							"strictness": 2
+						},
+						{
+							"exact_base_type": "_t2_jewellry",
+							"item_tier": "== 1",
+							"strictness": 2,
+							"hide": true
+						},
+						{
+							"exact_base_type": "_t3_jewellry",
+							"area_level": ">= 68",
+							"hide": true
+						}
+					],
+					"rarity": [
+						"rare"
+					],
+					"any_condition": {
+						"hide_jewellry": false
+					},
+					"exact_class": [
+						"Amulets",
+						"Rings",
+						"Belts"
+					]
+				}
+			]
+		},
+		{
+			"category": "Unidentified Rare Hider",
+			"comment": "All preceding rules are about showing rares, now we hide the rest of them.",
+			"rules": [
+				{
+					"area_level": ">= 68",
+					"hide": true,
+					"identified": false,
+					"rarity": [
+						"rare"
+					],
+					"exact_class": "_all_item_classes"
+				}
+			]
+		},
+		{
+			"category": "High-tier Bases",
+			"rules": [
+				{
+					"area_level": " < 68",
+					"item_tier": "> 1",
+					"rarity": [
+						"magic",
+						"rare"
+					],
+					"icon": {
+						"colour": "white",
+						"shape": "hexagon",
+						"size": "small"
+					}
+				},
+				{
+					"group": [
+						{
+							"exact_class": "_armours_and_weapons",
+							"any_condition": {
+								"ssf": true
+							}
+						},
+						{
+							"exact_class": "_all_item_classes",
+							"any_condition": {
+								"ssf": false
+							}
+						}
+					],
+					"area_level": ">= 68",
+					"item_tier": "== 1",
+					"rarity": [
+						"magic",
+						"rare"
+					],
+					"hide": true
+				},
+				{
+					"area_level": ">= 68",
+					"item_tier": "> 1",
+					"rarity": [
+						"magic",
+						"rare"
+					]
+				},
+				{
+					"area_level": ">= 68",
+					"item_tier": "> 3",
+					"rarity": [
+						"magic",
+						"rare"
+					],
+					"icon": {
+						"colour": "white",
+						"shape": "hexagon",
+						"size": "small"
+					}
+				},
+				{
+					"exact_class": "_all_item_classes",
+					"rarity": [
+						"rare"
+					]
+				}
+			]
+		},
+		{
+			"category": "Unique Items",
+			"rules": [
+				{
+					"rarity": [
+						"unique"
+					]
+				}
+			]
+		},
+		{
+			"category": "Catch-all and error handling",
+			"rules": [
+				{
+					"exact_class": [
+						"Currency"
+					],
+					"label": {
+						"text": "255 0 255 255",
+						"border": "255 0 255 255",
+						"background": "100 0 100 255"
+					},
+					"icon": {
+						"shape": "circle",
+						"colour": "pink",
+						"size": "large"
+					}
+				},
+				{
+					"label": {
+						"background": "255 255 255 150"
+					}
+				}
+			]
+		}
+	]
+}

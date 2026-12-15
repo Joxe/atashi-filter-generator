@@ -20,7 +20,8 @@ const INTEGER_VALUES : Array[String] = [
 	"gem_level",
 	"quality",
 	"item_level",
-	"item_tier"
+	"item_tier",
+	"waystone_tier"
 ]
 
 var m_strictness : int = 0
@@ -473,7 +474,11 @@ func _layout_to_filter_name(in_name : String) -> String:
 		"memory_strands":
 			return "MemoryStrands"
 		"map_tier":
+			# For PoE 1 maps
 			return "MapTier"
+		"waystone_tier":
+			# For PoE 2 maps
+			return "WaystoneTier"
 		"sockets":
 			return "Sockets"
 		"linked_sockets":

@@ -1,0 +1,17 @@
+{
+	"filters": [
+		{
+			"name": "Atashi 1.0 Standard"
+		}
+	],
+	"global_config": {
+		"global_label_overrides": {
+			"font_size": 28.0
+		},
+		"conditions": {
+			"patch_1.00": true
+		},
+		"string_collections": "./string_collections.json",
+		"layout": "./filter_layout.json"
+	}
+}

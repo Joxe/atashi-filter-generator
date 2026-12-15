@@ -143,6 +143,7 @@ func _generate_filter() -> void:
 		_print_error("No config file was found at '%s'" % m_filter_config_path)
 	
 	var filter_config_file : FileAccess = FileAccess.open(m_filter_config_path, FileAccess.ModeFlags.READ)
+	var filter_config_root : String = m_filter_config_path.left(m_filter_config_path.rfind("/"))
 	var filter_config : Dictionary = JSON.parse_string(filter_config_file.get_as_text())
 
 	# The base config is the basis on which each filter merges their filter specific settings into.
@@ -168,6 +169,9 @@ func _generate_filter() -> void:
 			for entry_key : String in filter_specific_config["conditions"].keys():
 				combined_config["conditions"][entry_key] = filter_specific_config["conditions"][entry_key]
 
+		if combined_config["layout"].begins_with("./"):
+			combined_config["layout"] = combined_config["layout"].replace("./", "%s/" % filter_config_root)
+
 		# Load the layout and string collections and make them into Dictionaries
 		if FileAccess.file_exists(combined_config["layout"]) == false:
 			_print_error("Error while creating filter '{0}', layout file '{1}' could not be found!".format([
@@ -188,6 +192,9 @@ func _generate_filter() -> void:
 				layout_json.get_error_message()
 			]))
 			continue
+
+		if combined_config["string_collections"].begins_with("./"):
+			combined_config["string_collections"] = combined_config["string_collections"].replace("./", "%s/" % filter_config_root)
 
 		# String Collections should be possible to be empty, they are not an requirement.
 		if FileAccess.file_exists(combined_config["string_collections"]):

@@ -1,0 +1,990 @@
+{
+	"_all_item_classes": [
+		"Body Armours",
+		"Boots",
+		"Bows",
+		"Crossbows",
+		"Daggers",
+		"Gloves",
+		"Helmets",
+		"Spears",
+		"Talismans",
+		"Traps",
+		"Foci",
+		"One Hand Maces",
+		"One Hand Swords",
+		"Quivers",
+		"Sceptres",
+		"Bucklers",
+		"Tower Shields",
+		"Targes",
+		"Crest Shields",
+		"Bucklers",
+		"Staves",
+		"Two Hand Maces",
+		"Two Hand Swords",
+		"Wands",
+		"Quarterstaves",
+		"Amulets",
+		"Rings",
+		"Belts"
+	],
+	"_armours_and_weapons": [
+		"Body Armours",
+		"Boots",
+		"Bows",
+		"Crossbows",
+		"Daggers",
+		"Gloves",
+		"Helmets",
+		"Spears",
+		"Talismans",
+		"Traps",
+		"Foci",
+		"One Hand Maces",
+		"One Hand Swords",
+		"Sceptres",
+		"Bucklers",
+		"Tower Shields",
+		"Targes",
+		"Crest Shields",
+		"Bucklers",
+		"Staves",
+		"Two Hand Maces",
+		"Two Hand Swords",
+		"Wands",
+		"Quarterstaves"
+	],
+	"_all_jewels": [
+		"Sapphire",
+		"Ruby",
+		"Emerald",
+		"Diamond"
+	],
+	"_lineage_supports": [
+		"Arakaali's Lust",
+		"Arjun's Medal",
+		"Dominus' Grasp",
+		"Eonyr's Thunder",
+		"Ratha's Assault",
+		"Tacati's Ire",
+		"Ahn's Citadel",
+		"Bhatair's Vengeance",
+		"Dialla's Desire",
+		"Doedre's Undoing",
+		"Kalisa's Crescendo",
+		"Morgana's Tempest",
+		"Oisín's Oath",
+		"Romira's Requital",
+		"Sione's Temper",
+		"Vilenta's Propulsion",
+		"Cirel's Cultivation",
+		"Daresso's Passion",
+		"Helbrym's Hide",
+		"Uruk's Smelting",
+		"Guatelitzi's Ablation",
+		"Hayoxi's Fulmination",
+		"Atziri's Communion",
+		"Atziri's Impatience",
+		"Zerphi's Infamy",
+		"Tecrod's Revenge",
+		"Amanamu's Tithe",
+		"Kulemak's Dominion",
+		"Kurgal's Leash",
+		"Kaom's Madness",
+		"Rakiata's Flow",
+		"Tasalio's Rhythm",
+		"Tawhoa's Tending",
+		"Varashta's Blessing",
+		"Zarokh's Refrain",
+		"Garukhan's Resolve",
+		"Khatal's Rejuvenation",
+		"Ailith's Chimes",
+		"Einhar's Beastrite",
+		"Rigwald's Ferocity",
+		"Atalui's Bloodletting",
+		"Atziri's Allure",
+		"Paquate's Pact",
+		"Xibaqua's Rending",
+		"Breachlord's Amalgam",
+		"Breachlord's Rift",
+		"Esh's Prowess",
+		"Tul's Avalanche",
+		"Vorana's Siege",
+		"Uhtred's Augury",
+		"Uhtred's Exodus",
+		"Uhtred's Omen",
+		"Sevira's Devotion",
+		"Sevira's Malice",
+		"Styrn's Ferocity",
+		"Styrn's Mountain",
+		"Olroth's Conviction",
+		"Olroth's Hubris",
+		"Arbiter's Ignition",
+		"Arbiter's Reach",
+		"Her Declaration",
+		"Prototype Seventeen",
+		"Seraph's Heart",
+		"Mórrigan's Insight",
+		"Tangmazu's Thurible",
+		"Trickster's Shard",
+		"Ixchel's Torment",
+		"Uhtred's Constellation",
+		"Uhtred's Rite",
+		"Medved's Felling",
+		"Vruun's Aftermath",
+		"Vruun's Inevitability",
+		"Esh's Radiance",
+		"Tul's Stillness",
+		"Uul-Netol's Embrace",
+		"Xoph's Pyre",
+		"Zarokh's Revolt"
+	],
+	"_dog_currencies": [
+		"Transmutation Shard",
+		"Alchemy Shard",
+		"Alteration Shard"
+	],
+	"_common_currencies": [
+		"Orb of Transmutation",
+		"Orb of Augmentation",
+		"Regal Shard",
+		"Lesser Jeweller's Orb"
+	],
+	"_uncommon_currencies": [
+		"Orb of Alchemy"
+	],
+	"_rare_currencies": [
+		"Orb of Chance",
+		"Blacksmith's Whetstone",
+		"Armourer's Scrap"
+	],
+	"_nice_currencies": [
+		"Regal Orb",
+		"Chaos Orb",
+		"Vaal Orb",
+		"Greater Jeweller's Orb",
+		"Greater Orb of Transmutation",
+		"Greater Orb of Augmentation"
+	],
+	"_high_tier_currencies": [
+		"Perfect Jeweller's Orb",
+		"Exalted Orb",
+		"Gemcutter's Prism",
+		"Glassblower's Bauble",
+		"Ancient Orb",
+		"Greater Regal Orb",
+		"Perfect Orb of Transmutation",
+		"Perfect Orb of Augmentation"
+	],
+	"_giga_tier_currencies": [
+		"Perfect Regal Orb",
+		"Divine Orb",
+		"Mirror of Kalandra",
+		"Mirror Shard",
+		"Orb of Conflict",
+		"Crusader's Exalted Orb",
+		"Awakener's Orb",
+		"Fracturing Orb",
+		"Orb of Annulment",
+		"Sacred Orb"
+	],
+	"_leader_veiled_mods": [
+		"Catarina's Veiled",
+		"Elreon's Veiled",
+		"Leo's Veiled",
+		"Rin's Veiled",
+		"Vagan's Veiled",
+		"Vorici's Veiled",
+		"Gravicius' Veiled",
+		"Guff's Veiled",
+		"Haku's",
+		"It That Fled's Veiled",
+		"Korell's Veiled",
+		"of Aisling's Veil",
+		"of Cameria's Veil",
+		"of Hillock's Veil",
+		"of Janus' Veil",
+		"of Jorgin's Veil",
+		"Riker",
+		"Tora's Veiled"
+	],
+	"_beyond_currencies": [
+		"Tainted Armourer's Scrap",
+		"Tainted Blacksmith's Whetstone",
+		"Tainted Chaos Orb",
+		"Tainted Chromatic Orb",
+		"Tainted Divine Teardrop",
+		"Tainted Exalted Orb",
+		"Tainted Jeweller's Orb",
+		"Tainted Mythic Orb",
+		"Tainted Orb of Fusing",
+		"Volatile Vaal Orb"
+	],
+	"_t1_daggers": [
+		"Honed Dagger",
+		"Plate Piercer",
+		"Spectral Kris",
+		"Ornate Knife",
+		"Storm Dagger",
+		"Ritual Dagger",
+		"Crescent Dagger"
+	],
+	"_t2_daggers": [
+		"Parrying Dagger",
+		"Charged Dirk",
+		"Cinquedea",
+		"Hexed Blade"
+	],
+	"_t1_talismans": [
+		"Ashbark Talisman",
+		"Alpha Talisman",
+		"Fang Talisman",
+		"Thunder Talisman",
+		"Fungal Talisman",
+		"Jade Talisman",
+		"Maji Talisman"
+	],
+	"_t2_talismans": [
+		"Wingbeat Talisman",
+		"Condemned Talisman",
+		"Spiny Talisman",
+		"Wildwood Talisman"
+	],
+	"_t1_sceptres": [
+		"Rattling Sceptre",
+		"Stoic Sceptre",
+		"Omen Sceptre",
+		"Shrine Sceptre",
+		"Clasped Sceptre",
+		"Wrath Sceptre",
+		"Chronal Sceptre"
+	],
+	"_t1_wands": [
+		"Withered Wand",
+		"Attuned Wand",
+		"Bone Wand",
+		"Siphoning Wand",
+		"Volatile Wand",
+		"Galvanic Wand",
+		"Frigid Wand",
+		"Searing Wand",
+		"Dueling Wand"
+	],
+	"_t1_spears": [
+		"Pronged Spear",
+		"Guardian Spear",
+		"Spiked Spear",
+		"Stalking Spear",
+		"Akoyan Spear",
+		"Flying Spear",
+		"Grand Spear"
+	],
+	"_t2_spears": [
+		"Jagged Spear",
+		"Helix Spear",
+		"Orichalcum Spear",
+		"Soaring Spear"
+	],
+	"_t1_1h_swords": [
+		"Dark Blade",
+		"Mortuary Sword",
+		"Sabre",
+		"Kalguuran Shortsword",
+		"Machete",
+		"Vampiric Sword",
+		"Messer",
+		"Imperial Sword",
+		"Molten Shortsword"
+	],
+	"_t2_1h_swords": [
+		"Kopis",
+		"Commander Sword",
+		"Falchion",
+		"Gothic Sword"
+	],
+	"_t1_1h_maces": [
+		"Flanged Mace",
+		"Crown Mace",
+		"Marauding Mace",
+		"Molten Hammer",
+		"Akoyan Club",
+		"Strife Pick",
+		"Fortified Hammer"
+	],
+	"_t2_1h_maces": [
+		"Jade Club",
+		"Lumen Mace",
+		"Execratus Hammer",
+		"Torment Club"
+	],
+	"_t1_bows": [
+		"Heavy Bow",
+		"Cavalry Bow",
+		"Warbow",
+		"Chieftain Bow",
+		"Guardian Bow",
+		"Warmonger Bow",
+		"Gemini Bow",
+		"Obliterator Bow",
+		"Fanatic Bow"
+	],
+	"_t2_bows": [
+		"Ironwood Shortbow",
+		"Tribal Bow",
+		"Double Limb Bow",
+		"Greatbow"
+	],
+	"_t1_staves": [
+		"Ashen Staff",
+		"Gelid Staff",
+		"Voltaic Staff",
+		"Druidic Staff",
+		"Pyrophyte Staff",
+		"Chiming Staff",
+		"Rending Staff",
+		"Reaping Staff",
+		"Roaring Staff",
+		"Paralysing Staff",
+		"Sanctified Staff"
+	],
+	"_t1_2h_swords": [
+		"Hungering Longsword",
+		"Flamberge",
+		"Lithe Blade",
+		"Greatsword",
+		"Ornate Longsword",
+		"Holy Longsword",
+		"Ancestral Sword",
+		"Khanda",
+		"Tyrant Blade",
+		"Balanced Longsword"
+	],
+	"_t2_2h_swords": [
+		"Twilight Longsword",
+		"Montante",
+		"Regalia Longsword",
+		"Dread Longsword"
+	],
+	"_t1_2h_maces": [
+		"Anvil Maul",
+		"Ironwood Greathammer",
+		"Massive Greathammer",
+		"Fanatic Greathammer",
+		"Tawhoan Greatclub",
+		"Ruination Maul"
+	],
+	"_t2_2h_maces": [
+		"Sacred Maul",
+		"Greatmace",
+		"Precise Greathammer",
+		"Giant Maul"
+	],
+	"_t1_traps": [
+		"Lethal Trap",
+		"Arsonist's Trap",
+		"Hook Trap",
+		"Heavy Trap",
+		"Masterwork Trap",
+		"Voltaic Trap",
+		"Mechanised Trap",
+		"Jaw Trap"
+	],
+	"_t2_traps": [
+		"Amphora Trap",
+		"Medallion Trap",
+		"Clockwork Trap",
+		"Refined Trap"
+	],
+	"_t1_quarterstaves": [
+		"Lunar Quarterstaff",
+		"Skullcrusher Quarterstaff",
+		"Pious Quarterstaff",
+		"Temple Spear",
+		"Razor Quarterstaff",
+		"Striking Quarterstaff",
+		"Bolting Quarterstaff",
+		"Dreaming Quarterstaff",
+		"Aegis Quarterstaff"
+	],
+	"_t2_quarterstaves": [
+		"Anima Quarterstaff",
+		"Graceful Quarterstaff",
+		"Aeonic Quarterstaff",
+		"Sinister Quarterstaff"
+	],
+	"_t1_crossbows": [
+		"Engraved Crossbow",
+		"Intricate Crossbow",
+		"Desolate Crossbow",
+		"Infernal Crossbow",
+		"Elegant Crossbow",
+		"Gemini Crossbow",
+		"Extravagant Crossbow",
+		"Siege Crossbow"
+	],
+	"_t2_crossbows": [
+		"Dedalian Crossbow",
+		"Esoteric Crossbow",
+		"Trarthan Cannon",
+		"Flexed Crossbow"
+	],
+	"_quivers": [
+		"Broadhead Quiver",
+		"Fire Quiver",
+		"Sacral Quiver",
+		"Two-Point Quiver",
+		"Blunt Quiver",
+		"Toxic Quiver",
+		"Serrated Quiver",
+		"Primed Quiver",
+		"Penetrating Quiver",
+		"Volant Quiver",
+		"Visceral Quiver"
+	],
+	"_t1_str_shields": [
+		"Tawhoan Tower Shield",
+		"Vaal Tower Shield"
+	],
+	"_t2_str_shields": [
+		"Fortress Tower Shield",
+		"Royal Tower Shield",
+		"Blacksteel Tower Shield"
+	],
+	"_t1_strdex_shields": [
+		"Soaring Targe",
+		"Golden Targe"
+	],
+	"_t2_strdex_shields": [
+		"Grand Targe",
+		"Mammoth Targe",
+		"Baroque Targe"
+	],
+	"_t1_dex_shields": [
+		"Ancient Buckler",
+		"Desert Buckler"
+	],
+	"_t2_dex_shields": [
+		"Aegis Buckler",
+		"Ornate Buckler",
+		"Gutspike Buckler"
+	],
+	"_t1_int_shields": [
+		"Sacred Focus",
+		"Tasalian Focus"
+	],
+	"_t2_int_shields": [
+		"Oracular Focus",
+		"Druidic Focus",
+		"Leyline Focus"
+	],
+	"_t1_intstr_shields": [
+		"Vaal Crest Shield",
+		"Blacksteel Crest Shield"
+	],
+	"_t2_intstr_shields": [
+		"Seer Crest Shield",
+		"Intricate Crest Shield",
+		"Sekheman Crest Shield"
+	],
+	"_t1_str_gloves": [
+		"Vaal Mitts",
+		"Massive Mitts"
+	],
+	"_t2_str_gloves": [
+		"Destroyer Mitts",
+		"Knightly Mitts",
+		"Ornate Mitts"
+	],
+	"_t1_strdex_gloves": [
+		"Cultist Gauntlets",
+		"Blacksteel Gauntlets"
+	],
+	"_t2_strdex_gloves": [
+		"Ornate Gauntlets",
+		"Steelmail Gauntlets",
+		"Commander Gauntlets"
+	],
+	"_t1_dex_gloves": [
+		"Barbed Bracers",
+		"Polished Bracers"
+	],
+	"_t2_dex_gloves": [
+		"Engraved Bracers",
+		"Stalking Bracers",
+		"Grand Bracers"
+	],
+	"_t1_dexint_gloves": [
+		"Vaal Wraps",
+		"Secured Wraps"
+	],
+	"_t2_dexint_gloves": [
+		"Utility Wraps",
+		"War Wraps",
+		"Elegant Wraps"
+	],
+	"_t1_int_gloves": [
+		"Vaal Gloves",
+		"Sirenscale Gloves"
+	],
+	"_t2_int_gloves": [
+		"Adorned Gloves",
+		"Grim Gloves",
+		"Opulent Gloves"
+	],
+	"_t1_intstr_gloves": [
+		"Gleaming Cuffs",
+		"Adherent Cuffs"
+	],
+	"_t2_intstr_gloves": [
+		"Signet Cuffs",
+		"Bound Cuffs",
+		"Ancient Cuffs"
+	],
+	"_t1_str_boots": [
+		"Vaal Greaves",
+		"Tasalian Greaves"
+	],
+	"_t2_str_boots": [
+		"Totemic Greaves",
+		"Bulwark Greaves",
+		"Ornate Greaves"
+	],
+	"_t1_strdex_boots": [
+		"Fortress Sabatons",
+		"Blacksteel Sabatons"
+	],
+	"_t2_strdex_boots": [
+		"Bold Sabatons",
+		"Veteran Sabatons",
+		"Noble Sabatons"
+	],
+	"_t1_dex_boots": [
+		"Dragonscale Boots",
+		"Drakeskin Boots"
+	],
+	"_t2_dex_boots": [
+		"Embroidered Boots",
+		"Cinched Boots",
+		"Cavalry Boots"
+	],
+	"_t1_dexint_boots": [
+		"Quickslip Shoes",
+		"Daggerfoot Shoes"
+	],
+	"_t2_dexint_boots": [
+		"Bladed Shoes",
+		"Wanderer Shoes",
+		"Charmed Shoes"
+	],
+	"_t1_int_boots": [
+		"Sandsworn Sandals",
+		"Sekhema Sandals"
+	],
+	"_t2_int_boots": [
+		"Elaborate Sandals",
+		"Bound Sandals",
+		"Luxurious Slippers"
+	],
+	"_t1_intstr_boots": [
+		"Warlock Leggings",
+		"Cryptic Leggings"
+	],
+	"_t2_intstr_boots": [
+		"Faithful Leggings",
+		"Apostle Leggings",
+		"Faithful Leggings"
+	],
+	"_t1_str_helmets": [
+		"Paragon Greathelm",
+		"Imperial Greathelm"
+	],
+	"_t2_str_helmets": [
+		"Guardian Greathelm",
+		"Warmonger Greathelm",
+		"Masked Greathelm"
+	],
+	"_t1_strdex_helmets": [
+		"Champion Helm",
+		"Gladiatorial Helm"
+	],
+	"_t2_strdex_helmets": [
+		"Gallant Helm",
+		"Warded Helm",
+		"Cryptic Helm"
+	],
+	"_t1_dex_helmets": [
+		"Trapper Hood",
+		"Freebooter Cap"
+	],
+	"_t2_dex_helmets": [
+		"Plumed Cap",
+		"Woven Cap",
+		"Desert Cap"
+	],
+	"_t1_dexint_helmets": [
+		"Soaring Mask",
+		"Grinning Mask"
+	],
+	"_t2_dexint_helmets": [
+		"Death Mask",
+		"Brigand Mask",
+		"Faridun Mask"
+	],
+	"_t1_int_helmets": [
+		"Kamasan Tiara",
+		"Ancestral Tiara"
+	],
+	"_t2_int_helmets": [
+		"Magus Tiara",
+		"Skycrown Tiara",
+		"Sorcerous Tiara"
+	],
+	"_t1_intstr_helmets": [
+		"Divine Crown",
+		"Cryptic Crown"
+	],
+	"_t2_intstr_helmets": [
+		"Archon Crown",
+		"Druidic Crown",
+		"Saintly Crown"
+	],
+	"_t1_str_body_armours": [
+		"Ornate Plate",
+		"Abyssal Cuirass",
+		"Utzaal Cuirass",
+		"Warlord Cuirass"
+	],
+	"_t2_str_body_armours": [
+		"Glorious Plate",
+		"Soldier Cuirass",
+		"Conqueror Plate"
+	],
+	"_t1_strdex_body_armours": [
+		"Tournament Mail",
+		"Overclad Armour",
+		"Death Mail",
+		"Thane Mail"
+	],
+	"_t2_strdex_body_armours": [
+		"Heroic Armour",
+		"Dastard Armour",
+		"Maji Platemail"
+	],
+	"_t1_dex_body_armours": [
+		"Swiftstalker Coat",
+		"Belted Coat",
+		"Slipstrike Vest",
+		"Adorned Coat",
+		"Wyrmscale Coat",
+		"Corsair Coat"
+	],
+	"_t2_dex_body_armours": [
+		"Strider Vest",
+		"Hardleather Coat",
+		"Exquisite Vest"
+	],
+	"_t1_dexint_body_armours": [
+		"Umbral Garb",
+		"Rambler Jacket",
+		"Assassin Garb",
+		"Falconer's Jacket",
+		"Austere Garb"
+	],
+	"_t2_dexint_body_armours": [
+		"Reckoner Jacket",
+		"Sleek Jacket"
+	],
+	"_t1_int_body_armours": [
+		"Vile Robe",
+		"Arcane Raiment",
+		"Enlightened Robe",
+		"Flowing Raiment",
+		"Sacramental Robe",
+		"Feathered Raiment"
+	],
+	"_t2_int_body_armours": [
+		"Scholar's Raiment",
+		"Havoc Raiment"
+	],
+	"_t1_intstr_body_armours": [
+		"Revered Vestments",
+		"Wolfskin Mantle",
+		"Corvus Mantle",
+		"Conjurer Mantle",
+		"Zenith Vestments",
+		"Death Mantle",
+		"Seastorm Mantle"
+	],
+	"_t2_intstr_body_armours": [
+		"Venerated Mantle"
+	],
+	"_t1_jewellry": [
+		"Solar Amulet",
+		"Lunar Amulet",
+		"Bloodstone Amulet",
+		"Distorted Amulet",
+		"Dusk Amulet",
+		"Gloam Amulet",
+		"Penumbra Amulet",
+		"Tenebrous Amulet",
+		"Twisted Amulet",
+		"Pearlescent Amulet",
+		"Corona Amulet",
+		"Lament Amulet",
+		"Portent Amulet",
+		"Absent Amulet",
+		"Dusk Ring",
+		"Gloam Ring",
+		"Penumbra Ring",
+		"Tenebrous Ring",
+		"Breach Ring",
+		"Grasping Ring",
+		"Kinetic Ring",
+		"Mnemonic Ring",
+		"Refined Breach Ring",
+		"Vitalic Ring",
+		"Oneiric Ring",
+		"Biostatic Ring",
+		"Wide Belt",
+		"Invoking Belt",
+		"Stalking Belt",
+		"Fine Belt"
+	],
+	"_t2_jewellry": [
+		"Amber Amulet",
+		"Jade Amulet",
+		"Lapis Amulet",
+		"Stellar Amulet",
+		"Ruby Ring",
+		"Sapphire Ring",
+		"Topaz Ring",
+		"Amethyst Ring",
+		"Pearl Ring",
+		"Prismatic Ring",
+		"Linen Belt",
+		"Rawhide Belt",
+		"Long Belt",
+		"Plate Belt",
+		"Ornate Belt",
+		"Forking Belt",
+		"Sinew Belt",
+		"Mail Belt",
+		"Double Belt",
+		"Heavy Belt",
+		"Utility Belt"
+	],
+	"_t3_jewellry": [
+		"Gold Amulet",
+		"Azure Amulet",
+		"Crimson Amulet"
+	],
+	"_dog_divination_cards": [
+		"The Fletcher",
+		"The Scholar",
+		"Thunderous Skies",
+		"The Witch",
+		"The Visionary",
+		"Prosperity",
+		"The Scarred Meadow",
+		"The Realm",
+		"The Porcupine",
+		"Cursed Words",
+		"The Lich",
+		"The Adventuring Spirit",
+		"The Surveyor",
+		"The Flora's Gift",
+		"The King's Blade",
+		"Unchained",
+		"The Lunaris Priestess",
+		"A Mother's Parting Gift",
+		"The One With All",
+		"Rats",
+		"The Arena Champion",
+		"The Hoarder",
+		"The Gambler",
+		"The Undisputed",
+		"The Battle Born",
+		"Death",
+		"Glimmer of Hope",
+		"The Gentleman",
+		"Last Hope",
+		"The Hermit",
+		"Shard of Fate",
+		"The Carrion Crow",
+		"Loyalty",
+		"A Dab of Ink",
+		"The Sword King's Salute",
+		"Rain of Chaos",
+		"Hubris",
+		"Destined to Crumble",
+		"The Wolf's Shadow",
+		"Hunter's Resolve",
+		"The Fathomless Depths",
+		"Emperor's Luck",
+		"Left to Fate",
+		"Mitts",
+		"The Body",
+		"Assassin's Favour",
+		"The Warden",
+		"The Penitent",
+		"The Twins",
+		"Struck by Lightning",
+		"The Standoff",
+		"The Mountain",
+		"The Surgeon",
+		"The Rabid Rhoa",
+		"The Web",
+		"The Explorer",
+		"The Gladiator",
+		"The Opulent",
+		"The Catalyst",
+		"Cartographer's Delight",
+		"Boundless Realms",
+		"The Blazing Fire",
+		"Thirst for Knowledge",
+		"The Golden Era",
+		"The Calling",
+		"The Stormcaller",
+		"Might is Right",
+		"The Metalsmith's Gift",
+		"The Harvester",
+		"The Inoculated",
+		"The Lover",
+		"The Sigil",
+		"The Insatiable",
+		"Lantador's Lost Love",
+		"The Demoness",
+		"The Tower",
+		"Rain Tempter",
+		"Turn the Other Cheek"
+	],
+	"_low_divination_cards": [
+		"The Endurance",
+		"Forbidden Power",
+		"The Wolverine",
+		"The Lord of Celebration",
+		"Vile Power",
+		"Three Voices",
+		"Three Faces in the Dark",
+		"The Survivalist",
+		"Lost Worlds",
+		"Light and Truth",
+		"Disdain",
+		"Azure Rage",
+		"Boon of Justice",
+		"Alone in the Darkness",
+		"The Doppelganger",
+		"Hope",
+		"The Deceiver",
+		"Humility",
+		"The Poet",
+		"The Price of Protection",
+		"A Sea of Blue",
+		"A Dusty Memory",
+		"Society's Remorse",
+		"Doedre's Madness",
+		"Acclimatisation",
+		"The Tireless Extractor",
+		"The Inventor",
+		"The Gemcutter",
+		"The Fool",
+		"Time-Lost Relic",
+		"The Army of Blood",
+		"The Wolf",
+		"The Lion",
+		"The Journalist",
+		"The Scavenger",
+		"Guardian's Challenge",
+		"Atziri's Arsenal",
+		"The Mercenary",
+		"The Rite of Elements",
+		"Gift of the Gemling Queen",
+		"The Jeweller's Boon",
+		"The Scout",
+		"Bound by Flame",
+		"Jack in the Box",
+		"The Cache",
+		"Dark Temptation",
+		"The Undaunted",
+		"The Sun",
+		"The Fox in the Brambles",
+		"The Aesthete",
+		"The Professor",
+		"Blind Venture",
+		"Vanity",
+		"Echoes of Love",
+		"Ever-Changing",
+		"The Encroaching Darkness",
+		"The Trial",
+		"Alivia's Grace",
+		"The Valkyrie",
+		"The Dragon"
+	],
+	"_mid_divination_cards": [
+		"The Summoner",
+		"Abandoned Wealth",
+		"The Skeleton",
+		"Vinia's Token",
+		"The Wretched",
+		"The Wrath",
+		"The Ruthless Ceinture",
+		"The Finishing Touch",
+		"Lucky Connections",
+		"Imperial Legacy",
+		"Something Dark",
+		"The Union",
+		"The Coming Storm",
+		"Broken Truce",
+		"The Spark and the Flame",
+		"Astral Protection",
+		"The Chosen",
+		"The Hale Heart",
+		"Demigod's Wager",
+		"The Wilted Rose",
+		"The Bones",
+		"Scholar of the Seas",
+		"The Pack Leader",
+		"Dying Anguish",
+		"The Betrayal",
+		"Runic Luck",
+		"The Void",
+		"The Side Quest",
+		"Volatile Power",
+		"Gemcutter's Promise",
+		"The Unexpected Prize",
+		"The Saint's Treasure",
+		"Call to the First Ones",
+		"Pride Before the Fall",
+		"Coveted Possession",
+		"The Fox",
+		"Earth Drinker",
+		"The Chains That Bind",
+		"Grave Knowledge",
+		"The Risk"
+	],
+	"_high_divination_cards": [
+		"The Cataclysm",
+		"The Drunken Aristocrat",
+		"The Heroic Shot",
+		"No Traces",
+		"The Mind's Eyes",
+		"Reckless Ambition",
+		"Triskaidekaphobia",
+		"The Hook",
+		"Chaotic Disposition",
+		"The Eldritch Decay",
+		"The Fortunate",
+		"Dialla's Subjugation",
+		"Brother's Stash",
+		"The Magma Crab",
+		"Heterochromia",
+		"Brush, Paint and Palette",
+		"The Nurse",
+		"Eldritch Perfection",
+		"Akil's Prophecy",
+		"Deathly Designs",
+		"The Patient"
+	],
+	"_dog_uniques": []
+}
