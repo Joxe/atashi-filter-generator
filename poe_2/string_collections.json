@@ -149,45 +149,50 @@
 		"Orb of Transmutation",
 		"Orb of Augmentation",
 		"Regal Shard",
-		"Lesser Jeweller's Orb"
+		"Lesser Jeweller's Orb",
+		"Artificer's Shard"
 	],
 	"_uncommon_currencies": [
-		"Orb of Alchemy"
+		"Orb of Alchemy",
+		"Chance Shard"
 	],
 	"_rare_currencies": [
 		"Orb of Chance",
 		"Blacksmith's Whetstone",
-		"Armourer's Scrap"
+		"Armourer's Scrap",
+		"Arcanist's Etcher"
 	],
 	"_nice_currencies": [
 		"Regal Orb",
 		"Chaos Orb",
 		"Vaal Orb",
+		"Exalted Orb",
 		"Greater Jeweller's Orb",
 		"Greater Orb of Transmutation",
-		"Greater Orb of Augmentation"
+		"Greater Orb of Augmentation",
+		"Artificer's Orb"
 	],
 	"_high_tier_currencies": [
-		"Perfect Jeweller's Orb",
-		"Exalted Orb",
 		"Gemcutter's Prism",
 		"Glassblower's Bauble",
 		"Ancient Orb",
 		"Greater Regal Orb",
 		"Perfect Orb of Transmutation",
-		"Perfect Orb of Augmentation"
+		"Perfect Orb of Augmentation",
+		"Greater Exalted Orb"
 	],
 	"_giga_tier_currencies": [
+		"Perfect Jeweller's Orb",
 		"Perfect Regal Orb",
 		"Divine Orb",
 		"Mirror of Kalandra",
 		"Mirror Shard",
 		"Orb of Conflict",
-		"Crusader's Exalted Orb",
 		"Awakener's Orb",
 		"Fracturing Orb",
 		"Orb of Annulment",
-		"Sacred Orb"
+		"Sacred Orb",
+		"Perfect Exalted Orb"
 	],
 	"_leader_veiled_mods": [
 		"Catarina's Veiled",

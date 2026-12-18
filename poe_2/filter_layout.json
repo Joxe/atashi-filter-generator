@@ -327,6 +327,22 @@
 			]
 		},
 		{
+			"category": "Ascendancy",
+			"rules": [
+				{
+					"exact_base_type": [
+						"Djinn Barya",
+						"Inscribed Ultimatum"
+					],
+					"icon": {
+						"colour": "green",
+						"shape": "diamond",
+						"size": "small"
+					}
+				}
+			]
+		},
+		{
 			"category": "Essences",
 			"rules": [
 				{
@@ -403,12 +419,55 @@
 			"category": "Delirium",
 			"rules": [
 				{
-					"base_type": [
-						"Ire"
+					"exact_base_type": [
+						"Ancient Diluted Liquid Greed",
+						"Ancient Diluted Liquid Guilt",
+						"Ancient Diluted Liquid Ire",
+						"Ancient Liquid Despair",
+						"Ancient Liquid Disgust",
+						"Ancient Liquid Envy",
+						"Ancient Liquid Paranoia",
+						"Ancient Potent Liquid Contempt",
+						"Ancient Potent Liquid Ferocity",
+						"Ancient Potent Liquid Melancholy",
+						"Ancient Concentrated Liquid Fear",
+						"Ancient Concentrated Liquid Suffering",
+						"Ancient Concentrated Liquid Isolation"
 					],
 					"exact_class": [
 						"Stackable Currency"
 					],
+					"effect": "grey",
+					"icon": {
+						"size": "large",
+						"colour": "grey",
+						"shape": "circle"
+					},
+					"label": {
+						"text": "0 0 0 255",
+						"background": "187 187 187 255"
+					}
+				},
+				{
+					"exact_base_type": [
+						"Diluted Liquid Ire",
+						"Diluted Liquid Guilt",
+						"Diluted Liquid Greed",
+						"Liquid Paranoia",
+						"Liquid Envy",
+						"Liquid Disgust",
+						"Liquid Despair",
+						"Potent Liquid Melancholy",
+						"Potent Liquid Ferocity",
+						"Potent Liquid Contempt",
+						"Concentrated Liquid Fear",
+						"Concentrated Liquid Suffering",
+						"Concentrated Liquid Isolation"
+					],
+					"exact_class": [
+						"Stackable Currency"
+					],
+					"effect": "grey",
 					"icon": {
 						"size": "small",
 						"colour": "grey",
@@ -422,13 +481,53 @@
 			"category": "Expedition",
 			"rules": [
 				{
-					"exact_class": [
-						"Expedition Logbooks"
+					"exact_base_type": [
+						"Verisium"
 					],
 					"effect": "grey",
 					"label": {
 						"text": "113 113 217 255",
 						"border": "113 113 217 255"
+					},
+					"icon": {
+						"colour": "grey",
+						"shape": "circle",
+						"size": "small"
+					}
+				},
+				{
+					"exact_class": [
+						"Stackable Currency"
+					],
+					"exact_base_type": [
+						"Runic Alloy",
+						"Adaptive Alloy",
+						"Expansive Alloy",
+						"Protective Alloy",
+						"Cyclonic Alloy",
+						"Mystic Alloy",
+						"Prismatic Alloy",
+						"Swift Alloy",
+						"Celestial Alloy",
+						"Sovereign Alloy",
+						"The Runebinder's Alloy",
+						"The Runefather's Alloy",
+						"Transcendent Alloy"
+					],
+					"effect": "grey",
+					"label": {
+						"text": "0 0 0 255",
+						"background": "113 113 217 255"
+					}
+				},
+				{
+					"exact_class": [
+						"Expedition Logbooks"
+					],
+					"effect": "grey",
+					"label": {
+						"text": "0 0 0 255",
+						"background": "113 113 217 255"
 					},
 					"icon": {
 						"colour": "grey",
@@ -439,9 +538,74 @@
 			]
 		},
 		{
+			"category": "Abyss",
+			"rules": [
+				{
+					"exact_class": [
+						"Stackable Currency"
+					],
+					"exact_base_type": [
+						"Gnawed Collarbone",
+						"Gnawed Jawbone",
+						"Gnawed Rib",
+						"Preserved Collarbone",
+						"Preserved Jawbone",
+						"Preserved Rib",
+						"Preserved Cranium",
+						"Ancient Collarbone",
+						"Ancient Jawbone",
+						"Ancient Rib"
+					]
+				},
+				{
+					"exact_class": [
+						"Omen"
+					],
+					"exact_base_type": [
+						"Omen of Abyssal Echoes",
+						"Omen of Dextral Necromancy",
+						"Omen of Light",
+						"Omen of Putrefaction",
+						"Omen of Sinistral Necromancy",
+						"Omen of the Blackblooded",
+						"Omen of the Liege",
+						"Omen of the Sovereign"
+					]
+				},
+				{
+					"exact_class": [
+						"Augment"
+					],
+					"exact_base_type": [
+						"Amanamu's Gaze",
+						"Kurgal's Gaze",
+						"Tecrod's Gaze",
+						"Ulaman's Gaze"
+					]
+				}
+			]
+		},
+		{
 			"category": "Currency",
 			"comment": "Currencies only have rules for *when* something gets hidden, if it's not explicitly marked as hidden it will be shown. The more common currencies are being hidden, even in larger stacks, as you approach the late game. SSF is more lenient and Ruthless is basically always showing everything.",
 			"rules": [
+				{
+					"exact_base_type": "_dog_currencies",
+					"hide": true,
+					"area_level": ">= 66"
+				},
+				{
+					"exact_base_type": "_common_currencies",
+					"hide": true,
+					"area_level": ">= 66",
+					"strictness": "> 0"
+				},
+				{
+					"exact_base_type": "_common_currencies",
+					"hide": true,
+					"area_level": ">= 72"
+
+				},
 				{
 					"group": [
 						{
@@ -515,18 +679,18 @@
 					"group": [
 						{
 							"hide": true,
-							"stack_size": "< 200"
+							"stack_size": "< 500"
 						},
 						{
 							"hide": true,
 							"strictness": 0,
-							"stack_size": "< 300",
+							"stack_size": "< 800",
 							"area_level": ">= 80"
 						},
 						{
 							"hide": true,
 							"strictness": ">= 1",
-							"stack_size": "< 800",
+							"stack_size": "< 1000",
 							"area_level": ">= 80"
 						},
 						{
