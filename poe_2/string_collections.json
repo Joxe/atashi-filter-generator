@@ -154,15 +154,14 @@
 	],
 	"_uncommon_currencies": [
 		"Orb of Alchemy",
-		"Chance Shard"
 	],
 	"_rare_currencies": [
-		"Orb of Chance",
 		"Blacksmith's Whetstone",
 		"Armourer's Scrap",
 		"Arcanist's Etcher"
 	],
 	"_nice_currencies": [
+		"Chance Shard",
 		"Regal Orb",
 		"Chaos Orb",
 		"Vaal Orb",
@@ -173,6 +172,7 @@
 		"Artificer's Orb"
 	],
 	"_high_tier_currencies": [
+		"Orb of Chance",
 		"Gemcutter's Prism",
 		"Glassblower's Bauble",
 		"Ancient Orb",
@@ -182,6 +182,8 @@
 		"Greater Exalted Orb"
 	],
 	"_giga_tier_currencies": [
+		"Architect's Orb",
+		"Vaal Armourer's Infuser",
 		"Perfect Jeweller's Orb",
 		"Perfect Regal Orb",
 		"Divine Orb",
@@ -991,5 +993,10 @@
 		"Deathly Designs",
 		"The Patient"
 	],
-	"_dog_uniques": []
+	"_dog_uniques": [
+		"Barrier Quarterstaff",
+		"Long Quarterstaff",
+		"Tempered Mitts",
+		"Bone Raiment"
+	]
 }

@@ -152,14 +152,14 @@
 					}
 				},
 				{
-					"area_level": "< 10",
+					"area_level": "< 66",
 					"exact_class": "_all_item_classes",
 					"rarity": [
 						"normal"
 					]
 				},
 				{
-					"area_level": "< 30",
+					"area_level": "< 66",
 					"exact_class": "_all_item_classes",
 					"rarity": [
 						"magic"
@@ -323,6 +323,22 @@
 						"Portal Scroll",
 						"Scroll of Wisdom"
 					]
+				}
+			]
+		},
+		{
+			"category": "Twilight Reliquary Keys",
+			"rules": [
+				{
+					"exact_base_type": [
+						"Twilight Reliquary Key"
+					],
+					"effect": "orange",
+					"icon": {
+						"colour": "orange",
+						"shape": "kite",
+						"size": "medium"
+					}
 				}
 			]
 		},
@@ -3177,6 +3193,26 @@
 		{
 			"category": "Unique Items",
 			"rules": [
+				{
+					"rarity": [
+						"unique"
+					]
+				}
+			]
+		},
+		{
+			"category": "Unique Items",
+			"rules": [
+				{
+					"hide": true,
+					"exact_base_type": "_dog_uniques",
+					"corrupted": false,
+					"identified": false,
+					"area_level": ">= 65",
+					"rarity": [
+						"unique"
+					]
+				},
 				{
 					"rarity": [
 						"unique"
